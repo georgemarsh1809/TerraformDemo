@@ -1,0 +1,25 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform crash logs
+crash.log
+
+# Directory created by Terraform for plugins and modules
+.terraform/
+
+# Lock file (optional to track in repo; safer to ignore)
+.terraform.lock.hcl
+
+# Local variable files (contain sensitive info like bucket names, IPs, keys)
+terraform.tfvars
+*.tfvars
+
+# MacOS system files
+.DS_Store
+
+# Optional editor files
+*.swp
+*.swo
+.vscode/
+.idea/
